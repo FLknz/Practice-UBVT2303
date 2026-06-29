@@ -1,0 +1,2 @@
+Account: NT AUTHORITY\яхярелю
+RESULT=OK

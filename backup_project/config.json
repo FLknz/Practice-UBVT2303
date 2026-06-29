@@ -1,0 +1,5 @@
+{
+  "source_dir": "source_files",
+  "backup_dir": "backups",
+  "log_file": "logs/backup.log"
+}
